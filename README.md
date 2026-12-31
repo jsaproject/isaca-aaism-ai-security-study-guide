@@ -179,7 +179,7 @@ In AAISM role analysis, developer, provider, deployer, and user are distinguishe
 
 - **Full online study guide & flashcards:** [AAISM Study Guide on PassIT](https://passitstudy.com/en/guides/isaca_aaism/)
 - **5 more explained exam questions:** [AAISM Free Exam Questions](https://passitstudy.com/en/certifications/isaca_aaism/practice/)
-- **Free 20-question timed mock (no sign-up):** [Start free AAISM mock exam](https://passitstudy.com/en/demo/isaca_aaism/#demo)
+- **Free 20-question timed mock (no sign-up):** [Start free AAISM practice exam](https://passitstudy.com/en/exam/isaca_aaism/)
 - **Complete bank (577 explained questions, 120 flashcards, 43 cheat-sheet cards, 3 guide chapters, €2.99 one-time, no subscription):** [AAISM Certification Pack](https://passitstudy.com/en/certifications/isaca_aaism/)
 
 ## Disclaimer
